@@ -1,0 +1,900 @@
+{
+  "name": "Stock Rebalancing",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "triggerAtHour": 7
+            }
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.4,
+      "position": [
+        -192,
+        272
+      ],
+      "id": "aca828df-ea85-4e19-94a8-6f2d9073e04a",
+      "name": "Schedule Trigger"
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        -192,
+        -144
+      ],
+      "id": "89ce46d1-0375-4cdc-ab93-6d48bbc33776",
+      "name": "When clicking ‘Execute workflow’"
+    },
+    {
+      "parameters": {
+        "documentId": {
+          "__rl": true,
+          "value": "YOUR_GOOGLE_SHEET_ID",
+          "mode": "list",
+          "cachedResultName": "Stock Rebalancing",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/YOUR_GOOGLE_SHEET_ID/edit"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "YOUR_SHEET_TAB_ID",
+          "mode": "list",
+          "cachedResultName": "Settings",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/YOUR_GOOGLE_SHEET_ID/edit#gid=YOUR_SHEET_TAB_ID"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        320,
+        96
+      ],
+      "id": "381ffa57-22a2-4758-926c-addba1df4d75",
+      "name": "Read Settings",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "YOUR_GOOGLESHEETS_CREDENTIAL_ID",
+          "name": "YOUR_GOOGLESHEETSOAUTH2API_CREDENTIAL"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "documentId": {
+          "__rl": true,
+          "value": "YOUR_GOOGLE_SHEET_ID",
+          "mode": "list",
+          "cachedResultName": "Stock Rebalancing",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/YOUR_GOOGLE_SHEET_ID/edit"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "YOUR_SHEET_TAB_ID",
+          "mode": "name",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/YOUR_GOOGLE_SHEET_ID/edit#gid=YOUR_SHEET_TAB_ID"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        640,
+        96
+      ],
+      "executeOnce": true,
+      "id": "59b4e5f2-5c11-4344-b96b-3b9f74fccc2c",
+      "name": "Read Stores",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "YOUR_GOOGLESHEETS_CREDENTIAL_ID",
+          "name": "YOUR_GOOGLESHEETSOAUTH2API_CREDENTIAL"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "documentId": {
+          "__rl": true,
+          "value": "YOUR_GOOGLE_SHEET_ID",
+          "mode": "list",
+          "cachedResultName": "Stock Rebalancing",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/YOUR_GOOGLE_SHEET_ID/edit"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "YOUR_SHEET_TAB_ID",
+          "mode": "name",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/YOUR_GOOGLE_SHEET_ID/edit#gid=YOUR_SHEET_TAB_ID"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        848,
+        96
+      ],
+      "executeOnce": true,
+      "id": "af46150e-64af-4d3f-9768-4322ca176fa9",
+      "name": "Read Products",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "YOUR_GOOGLESHEETS_CREDENTIAL_ID",
+          "name": "YOUR_GOOGLESHEETSOAUTH2API_CREDENTIAL"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "documentId": {
+          "__rl": true,
+          "value": "YOUR_GOOGLE_SHEET_ID",
+          "mode": "list",
+          "cachedResultName": "Stock Rebalancing",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/YOUR_GOOGLE_SHEET_ID/edit"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "YOUR_SHEET_TAB_ID",
+          "mode": "name",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/YOUR_GOOGLE_SHEET_ID/edit#gid=YOUR_SHEET_TAB_ID"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        1088,
+        96
+      ],
+      "executeOnce": true,
+      "id": "e710d91f-73d0-4724-b9ac-b2048f56c6a9",
+      "name": "Read Stock",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "YOUR_GOOGLESHEETS_CREDENTIAL_ID",
+          "name": "YOUR_GOOGLESHEETSOAUTH2API_CREDENTIAL"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "documentId": {
+          "__rl": true,
+          "value": "YOUR_GOOGLE_SHEET_ID",
+          "mode": "list",
+          "cachedResultName": "Stock Rebalancing",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/YOUR_GOOGLE_SHEET_ID/edit"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "YOUR_SHEET_TAB_ID",
+          "mode": "name",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/YOUR_GOOGLE_SHEET_ID/edit#gid=YOUR_SHEET_TAB_ID"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        1328,
+        96
+      ],
+      "executeOnce": true,
+      "id": "f88adffd-1552-46aa-a3c4-e7ad985831d1",
+      "name": "Read Sales",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "YOUR_GOOGLESHEETS_CREDENTIAL_ID",
+          "name": "YOUR_GOOGLESHEETSOAUTH2API_CREDENTIAL"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "documentId": {
+          "__rl": true,
+          "value": "YOUR_GOOGLE_SHEET_ID",
+          "mode": "list",
+          "cachedResultName": "Stock Rebalancing",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/YOUR_GOOGLE_SHEET_ID/edit"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "YOUR_SHEET_TAB_ID",
+          "mode": "list",
+          "cachedResultName": "Distances",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/YOUR_GOOGLE_SHEET_ID/edit#gid=YOUR_SHEET_TAB_ID"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        1568,
+        96
+      ],
+      "executeOnce": true,
+      "id": "69b0955b-0fe3-4acd-81c8-98468e9c6ee3",
+      "name": "Read Distances",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "YOUR_GOOGLESHEETS_CREDENTIAL_ID",
+          "name": "YOUR_GOOGLESHEETSOAUTH2API_CREDENTIAL"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "// ===== Node 1: Measure Demand =====\n// n8n Code node. Language: JavaScript. Mode: Run Once for All Items.\n// Needs: Read Settings, Read Stores, Read Products, Read Stock, Read Sales.\n// Output: one item per store/product with days of stock and a status.\n\nconst CHECK_ALL_CLASSES = false; // true = ignore the \"SLOW only on Monday\" rule while testing\n\nconst get = name => $(name).all().map(i => i.json);\nconst n = v => Number(v);\nconst money = x => Math.round(x * 100) / 100;\nconst S = {}; get('Read Settings').forEach(r => { S[r.key] = r.value; });\nconst stores = get('Read Stores'), products = get('Read Products'), stock = get('Read Stock'), sales = get('Read Sales');\nconst size = Object.fromEntries(stores.map(s => [s.store_id, n(s.size_factor)]));\nconst prod = Object.fromEntries(products.map(p => [p.sku, p]));\n\n// 1. Sales of the last window_days (ending at the latest sales date)\nconst asOf = sales.reduce((m, r) => (String(r.date).slice(0, 10) > m ? String(r.date).slice(0, 10) : m), '');\nconst start = new Date(asOf + 'T00:00:00Z'); start.setUTCDate(start.getUTCDate() - n(S.window_days) + 1);\nconst startStr = start.toISOString().slice(0, 10);\nconst sold = {};\nfor (const r of sales) {\n  const d = String(r.date).slice(0, 10);\n  if (d >= startStr && d <= asOf) { const k = r.store_id + '|' + r.sku; sold[k] = (sold[k] || 0) + n(r.qty); }\n}\n\n// 2. Rules per turnover class\nconst rule = c => { const k = c.toLowerCase();\n  return { low: n(S[k + '_shortage_days']), high: n(S[k + '_surplus_days']), target: n(S[k + '_target_days']), keep: n(S[k + '_keep_days']) }; };\nconst weekday = new Date().toLocaleDateString('en-GB', { weekday: 'long', timeZone: 'Europe/Paris' });\nconst checkedToday = c => CHECK_ALL_CLASSES || c !== 'SLOW' || weekday === S.check_slow_on_weekday;\nconst median = a => { const s = [...a].sort((x, y) => x - y), m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };\nconst perSize = {};\nfor (const r of stock) (perSize[r.sku] = perSize[r.sku] || []).push((sold[r.store_id + '|' + r.sku] || 0) / size[r.store_id]);\n\n// 3. Label every store/product: SHORTAGE, SURPLUS, OK, GHOST_SUSPECT or SKIPPED\nreturn stock.map(r => {\n  const p = prod[r.sku], ru = rule(p.turnover_class), qty = n(r.qty), units = sold[r.store_id + '|' + r.sku] || 0;\n  const avg = units / n(S.window_days), cover = avg > 0 ? qty / avg : 9999;\n  const expected = median(perSize[r.sku]) * size[r.store_id];\n  let status = 'OK';\n  if (!checkedToday(p.turnover_class)) status = 'SKIPPED';\n  else if (units === 0 && qty > 0 && expected >= n(S.ghost_min_expected_units)) status = 'GHOST_SUSPECT';\n  else if (avg > 0 && cover < ru.low) status = 'SHORTAGE';\n  else if (cover > ru.high) status = 'SURPLUS';\n  return { json: { store_id: r.store_id, sku: r.sku, qty, avg: avg, cover: cover, status,\n    target: ru.target, keep: ru.keep, high: ru.high, last_count_date: r.last_count_date, expected: expected, as_of: asOf } };\n});"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1792,
+        96
+      ],
+      "id": "dc4013a9-fb92-4381-bd8c-d2f2b375a4ad",
+      "name": "Measure Demand"
+    },
+    {
+      "parameters": {
+        "jsCode": "// ===== Node 2: Find Transfers =====\n// n8n Code node. Language: JavaScript. Mode: Run Once for All Items.\n// Needs: Measure Demand, Read Settings, Read Products, Read Distances.\n// Output: possible moves (kind LINE) and shortages nobody can fill (kind REORDER).\n\nconst get = name => $(name).all().map(i => i.json);\nconst n = v => Number(v);\nconst money = x => Math.round(x * 100) / 100;\nconst S = {}; get('Read Settings').forEach(r => { S[r.key] = r.value; });\nconst prod = Object.fromEntries(get('Read Products').map(p => [p.sku, p]));\nconst km = {}; get('Read Distances').forEach(d => { km[d.from_store + '|' + d.to_store] = n(d.km); });\nconst rows = get('Measure Demand');\n\nconst out = [];\nfor (const sku of Object.keys(prod)) {\n  const p = prod[sku], pack = n(p.pack_size), vol = n(p.volume), cost = n(p.unit_cost), margin = n(p.unit_price_ht) - cost;\n  const items = rows.filter(r => r.sku === sku);\n  // stores that can give: surplus, but always keep \"keep_days\" of stock\n  const src = items.filter(r => r.status === 'SURPLUS').map(r => ({ ...r, movable: Math.floor(r.qty - r.keep * r.avg) })).filter(r => r.movable > 0);\n  // stores that need stock: shortage, most urgent first\n  const dst = items.filter(r => r.status === 'SHORTAGE').sort((a, b) => a.cover - b.cover);\n  for (const d of dst) {\n    const needRaw = Math.max(0, d.target * d.avg - d.qty);\n    let need = Math.ceil(needRaw / pack) * pack, moved = 0;\n    while (need > 0) {\n      let best = null;\n      for (const s of src) {\n        let qty = Math.min(need, s.movable); qty = Math.floor(qty / pack) * pack;   // whole cartons only\n        if (qty < pack || qty * cost < n(S.min_line_value_eur)) continue;\n        const dist = km[s.store_id + '|' + d.store_id];\n        const benefit = Math.min(qty, needRaw - moved) * margin * n(S.lost_sale_rate);\n        const net = benefit - n(S.van_cost_per_km_eur) * dist * (qty * vol / n(S.van_capacity_units));\n        if (net > 0 && (!best || net > best.net)) best = { s, qty, benefit, dist, net };\n      }\n      if (!best) break;\n      out.push({ json: { kind: 'LINE', sku, product: p.name, from: best.s.store_id, to: d.store_id, qty: best.qty,\n        km: best.dist, volume: best.qty * vol, benefit: best.benefit } });\n      best.s.movable -= best.qty; need -= best.qty; moved += best.qty;\n    }\n    const left = needRaw - moved;\n    if (left >= pack) out.push({ json: { kind: 'REORDER', store_id: d.store_id, sku, product: p.name,\n      qty_needed: Math.ceil(left / pack) * pack, days_cover: money(d.cover) } });\n  }\n}\nreturn out;"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2016,
+        96
+      ],
+      "id": "1a0a0245-5973-480f-8a69-74547763fd9a",
+      "name": "Find Transfers"
+    },
+    {
+      "parameters": {
+        "jsCode": "// ===== Node 3: Build Outputs =====\n// n8n Code node. Language: JavaScript. Mode: Run Once for All Items.\n// Needs: Find Transfers, Measure Demand, Read Settings, Read Products.\n// Output items have a \"kind\": TRANSFER, PROMOTION, REORDER, RECOUNT, SUMMARY.\n\nconst get = name => $(name).all().map(i => i.json);\nconst n = v => Number(v);\nconst money = x => Math.round(x * 100) / 100;\nconst S = {}; get('Read Settings').forEach(r => { S[r.key] = r.value; });\nconst prod = Object.fromEntries(get('Read Products').map(p => [p.sku, p]));\nconst rows = get('Measure Demand');\nconst found = get('Find Transfers');\nconst lines = found.filter(x => x.kind === 'LINE'), reorders = found.filter(x => x.kind === 'REORDER');\nconst movedFrom = {};\nfor (const l of lines) movedFrom[l.from + '|' + l.sku] = (movedFrom[l.from + '|' + l.sku] || 0) + l.qty;\n\n// 1. Lines of the same route share vans; drop lines/routes that do not pay\nconst routes = {};\nfor (const l of lines) (routes[l.from + '|' + l.to] = routes[l.from + '|' + l.to] || []).push(l);\nconst today = new Date().toISOString().slice(0, 10);\nconst out = []; let seq = 0, totalNet = 0, totalCost = 0, vans = 0;\nfor (const ls0 of Object.values(routes)) {\n  let ls = ls0, vol, nv, cost, benefit; const dist = ls0[0].km;\n  while (ls.length) {\n    vol = ls.reduce((a, l) => a + l.volume, 0); nv = Math.ceil(vol / n(S.van_capacity_units));\n    cost = nv * (n(S.van_fixed_cost_eur) + n(S.van_cost_per_km_eur) * dist);\n    benefit = ls.reduce((a, l) => a + l.benefit, 0);\n    if (benefit - cost <= 0) { ls = []; break; }\n    const share = l => l.benefit - cost * l.volume / vol;\n    const worst = ls.reduce((w, l) => (share(l) < share(w) ? l : w));\n    if (share(worst) >= 0) break;\n    ls = ls.filter(l => l !== worst);\n  }\n  for (const l of ls0) if (!ls.includes(l)) movedFrom[l.from + '|' + l.sku] -= l.qty;\n  if (!ls.length) continue;\n  totalNet += benefit - cost; totalCost += cost; vans += nv;\n  for (const l of ls) {\n    const c = cost * l.volume / vol; seq += 1;\n    out.push({ json: { kind: 'TRANSFER', transfer_id: 'T-' + today + '-' + String(seq).padStart(3, '0'), created_date: today,\n      sku: l.sku, product: l.product, from_store: l.from, to_store: l.to, qty: l.qty, km: l.km,\n      benefit_eur: money(l.benefit), cost_eur: money(c), net_saving_eur: money(l.benefit - c),\n      status: 'proposed', approved_by: '', approved_at: '' } });\n  }\n}\n\n// 2. Surplus not moved -> promotion. Stock we cannot trust -> recount.\nlet promoCount = 0, recountCount = 0;\nfor (const r of rows) {\n  const p = prod[r.sku];\n  if (r.status === 'SURPLUS') {\n    const left = Math.floor(r.qty - r.keep * r.avg) - (movedFrom[r.store_id + '|' + r.sku] || 0);\n    if (left * n(p.unit_cost) < n(S.min_line_value_eur)) continue;\n    const ratio = r.cover / r.high; promoCount += 1;\n    out.push({ json: { kind: 'PROMOTION', store_id: r.store_id, sku: r.sku, product: p.name, excess_units: left,\n      days_cover: money(r.cover), suggested_discount_pct: ratio > 4 ? 30 : ratio > 2 ? 20 : 10,\n      excess_value_eur: money(left * n(p.unit_cost)) } });\n  }\n  if (r.status === 'GHOST_SUSPECT') { recountCount += 1;\n    out.push({ json: { kind: 'RECOUNT', store_id: r.store_id, sku: r.sku, product: p.name, system_qty: r.qty,\n      expected_sales: money(r.expected), last_count_date: r.last_count_date } }); }\n}\nreorders.forEach(x => out.push({ json: x }));\nconst count = s => rows.filter(r => r.status === s).length;\nout.push({ json: { kind: 'SUMMARY', as_of_sales_date: rows[0].as_of, rows_checked: rows.length, shortage: count('SHORTAGE'),\n  surplus: count('SURPLUS'), ghost_suspect: count('GHOST_SUSPECT'), transfers: seq, vans, transport_cost_eur: money(totalCost),\n  net_saving_eur: money(totalNet), promotions: promoCount, reorders: reorders.length, recounts: recountCount } });\nreturn out;"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2208,
+        96
+      ],
+      "id": "3ec091de-cb2a-43be-866e-85f4e3a37fba",
+      "name": "Build Outputs"
+    },
+    {
+      "parameters": {
+        "rules": {
+          "values": [
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "leftValue": "={{ $json.kind }}",
+                    "rightValue": "TRANSFER",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    },
+                    "id": "c040620f-1764-43aa-872e-9fdb0c06c8b5"
+                  }
+                ],
+                "combinator": "and"
+              }
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "id": "d0ceebe4-74e1-4c99-bef8-332f2a6dd724",
+                    "leftValue": "={{ $json.kind }}",
+                    "rightValue": "PROMOTION",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              }
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "id": "3cdfa8d7-8ce0-4bb4-8588-16853d7abb5a",
+                    "leftValue": "={{ $json.kind }}",
+                    "rightValue": "REORDER",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              }
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "id": "4be7a79f-8589-4d1d-83f1-f64894a7af13",
+                    "leftValue": "={{ $json.kind }}",
+                    "rightValue": "RECOUNT",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              }
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "id": "ab54a80f-a414-46c9-a8ad-69121ca20ba4",
+                    "leftValue": "={{ $json.kind }}",
+                    "rightValue": "SUMMARY",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              }
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3.4,
+      "position": [
+        2560,
+        32
+      ],
+      "id": "e1a7fd9a-5a4c-4f9d-85b4-cc8507633160",
+      "name": "Sort by Type"
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "YOUR_GOOGLE_SHEET_ID",
+          "mode": "list",
+          "cachedResultName": "Stock Rebalancing",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/YOUR_GOOGLE_SHEET_ID/edit"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "YOUR_SHEET_TAB_ID",
+          "mode": "list",
+          "cachedResultName": "Transfers",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/YOUR_GOOGLE_SHEET_ID/edit#gid=YOUR_SHEET_TAB_ID"
+        },
+        "columns": {
+          "mappingMode": "autoMapInputData",
+          "value": {},
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "transfer_id",
+              "displayName": "transfer_id",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "created_date",
+              "displayName": "created_date",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "sku",
+              "displayName": "sku",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "product",
+              "displayName": "product",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "from_store",
+              "displayName": "from_store",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "to_store",
+              "displayName": "to_store",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "qty",
+              "displayName": "qty",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "km",
+              "displayName": "km",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "benefit_eur",
+              "displayName": "benefit_eur",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "cost_eur",
+              "displayName": "cost_eur",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "net_saving_eur",
+              "displayName": "net_saving_eur",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "status",
+              "displayName": "status",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "approved_by",
+              "displayName": "approved_by",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "approved_at",
+              "displayName": "approved_at",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "kind",
+              "displayName": "kind",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        3648,
+        0
+      ],
+      "id": "fecde2eb-897a-4729-ab90-0e00ed46c59a",
+      "name": "Append row in sheet",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "YOUR_GOOGLESHEETS_CREDENTIAL_ID",
+          "name": "YOUR_GOOGLESHEETSOAUTH2API_CREDENTIAL"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": []
+        },
+        "includeOtherFields": true,
+        "include": "except",
+        "excludeFields": "kind",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        2976,
+        16
+      ],
+      "id": "6c206a39-6337-47ed-9299-4fc3675d2b66",
+      "name": "Remove Kind"
+    },
+    {
+      "parameters": {
+        "jsCode": "const outputs = $('Build Outputs').all().map(i => i.json);\nconst settings = $('Read Settings').all().map(i => Object.values(i.json));\n\nlet to = 'manager@example.com';\nfor (const row of settings) {\n  if (String(row[0]).trim() === 'manager_email' && row[1]) to = String(row[1]).trim();\n}\n\nconst BASE = 'https://YOUR_PUBLIC_N8N_URL/webhook/transfer-decision';\nconst transfers = outputs.filter(o => o.kind === 'TRANSFER');\nconst promos = outputs.filter(o => o.kind === 'PROMOTION');\nconst reorders = outputs.filter(o => o.kind === 'REORDER');\nconst recounts = outputs.filter(o => o.kind === 'RECOUNT');\nconst summary = outputs.find(o => o.kind === 'SUMMARY') || {};\n\nconst td = 'style=\"padding:6px;border:1px solid #ddd;\"';\nconst transferRows = transfers.map(t => {\n  const approve = `${BASE}?id=${encodeURIComponent(t.transfer_id)}&action=approve`;\n  const reject = `${BASE}?id=${encodeURIComponent(t.transfer_id)}&action=reject`;\n  return `<tr>\n    <td ${td}>${t.transfer_id}</td>\n    <td ${td}>${t.product}</td>\n    <td ${td}>${t.from_store} to ${t.to_store}</td>\n    <td ${td}>${t.qty}</td>\n    <td ${td}>${t.net_saving_eur} EUR</td>\n    <td ${td}><a href=\"${approve}\">Approve</a> | <a href=\"${reject}\">Reject</a></td>\n  </tr>`;\n}).join('');\n\nconst summaryRows = Object.entries(summary)\n  .filter(([k]) => k !== 'kind')\n  .map(([k, v]) => `<li>${k}: <b>${v}</b></li>`).join('');\n\nconst html = `\n<h2>Multi-store - Stock rebalancing proposal</h2>\n<h3>Summary</h3><ul>${summaryRows}</ul>\n<h3>Proposed transfers (${transfers.length})</h3>\n<table style=\"border-collapse:collapse;\">\n<tr><th ${td}>ID</th><th ${td}>Product</th><th ${td}>Route</th><th ${td}>Qty</th><th ${td}>Net saving</th><th ${td}>Decision</th></tr>\n${transferRows}\n</table>\n<h3>Other actions</h3>\n<ul>\n<li>Promotions suggested: <b>${promos.length}</b></li>\n<li>Reorders needed: <b>${reorders.length}</b></li>\n<li>Stock recounts requested: <b>${recounts.length}</b></li>\n</ul>`;\n\nreturn [{ json: { to, subject: `Stock rebalancing - ${transfers.length} transfers to approve`, html } }];"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        3952,
+        -16
+      ],
+      "id": "ab38707c-fda5-4338-8609-2c507cad6d6e",
+      "name": "build email"
+    },
+    {
+      "parameters": {
+        "sendTo": "={{ $json.to }}",
+        "subject": "={{ $json.subject }}",
+        "message": "={{ $json.html }}",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "position": [
+        4144,
+        -16
+      ],
+      "id": "34ba7779-324f-4abf-ba59-38a7456f5b97",
+      "name": "Send Approval Email",
+      "webhookId": "YOUR_WEBHOOK_ID",
+      "credentials": {
+        "gmailOAuth2": {
+          "id": "YOUR_GMAILOAUTH2_CREDENTIAL_ID",
+          "name": "YOUR_GMAILOAUTH2_CREDENTIAL"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "documentId": {
+          "__rl": true,
+          "value": "YOUR_GOOGLE_SHEET_ID",
+          "mode": "list",
+          "cachedResultName": "Stock Rebalancing",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/YOUR_GOOGLE_SHEET_ID/edit"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "YOUR_SHEET_TAB_ID",
+          "mode": "list",
+          "cachedResultName": "Transfers",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/YOUR_GOOGLE_SHEET_ID/edit#gid=YOUR_SHEET_TAB_ID"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        3200,
+        16
+      ],
+      "id": "be94bbbd-3622-4a87-ad67-34e82d036e96",
+      "name": "Read Existing Transfers",
+      "alwaysOutputData": true,
+      "executeOnce": true,
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "YOUR_GOOGLESHEETS_CREDENTIAL_ID",
+          "name": "YOUR_GOOGLESHEETSOAUTH2API_CREDENTIAL"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "const newRows = $('Remove Kind').all().map(i => i.json);\nconst existing = new Set(\n  $('Read Existing Transfers').all()\n    .map(i => String(i.json.transfer_id || ''))\n    .filter(Boolean)\n);\nreturn newRows\n  .filter(r => !existing.has(String(r.transfer_id)))\n  .map(r => ({ json: r }));"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        3424,
+        16
+      ],
+      "id": "8f65a073-7bd7-4edc-b441-4b4427be7c97",
+      "name": "Skip Duplicates"
+    }
+  ],
+  "connections": {
+    "Schedule Trigger": {
+      "main": [
+        [
+          {
+            "node": "Read Settings",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "When clicking ‘Execute workflow’": {
+      "main": [
+        [
+          {
+            "node": "Read Settings",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read Stores": {
+      "main": [
+        [
+          {
+            "node": "Read Products",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read Products": {
+      "main": [
+        [
+          {
+            "node": "Read Stock",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read Stock": {
+      "main": [
+        [
+          {
+            "node": "Read Sales",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read Sales": {
+      "main": [
+        [
+          {
+            "node": "Read Distances",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read Settings": {
+      "main": [
+        [
+          {
+            "node": "Read Stores",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read Distances": {
+      "main": [
+        [
+          {
+            "node": "Measure Demand",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Measure Demand": {
+      "main": [
+        [
+          {
+            "node": "Find Transfers",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Find Transfers": {
+      "main": [
+        [
+          {
+            "node": "Build Outputs",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Build Outputs": {
+      "main": [
+        [
+          {
+            "node": "Sort by Type",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Sort by Type": {
+      "main": [
+        [
+          {
+            "node": "Remove Kind",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    "Remove Kind": {
+      "main": [
+        [
+          {
+            "node": "Read Existing Transfers",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Append row in sheet": {
+      "main": [
+        [
+          {
+            "node": "build email",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "build email": {
+      "main": [
+        [
+          {
+            "node": "Send Approval Email",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read Existing Transfers": {
+      "main": [
+        [
+          {
+            "node": "Skip Duplicates",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Skip Duplicates": {
+      "main": [
+        [
+          {
+            "node": "Append row in sheet",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "meta": {
+    "templateCredsSetupCompleted": true
+  },
+  "nodeGroups": []
+}

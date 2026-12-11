@@ -1,0 +1,22 @@
+key,value,description
+window_days,14,Days of sales used to measure demand
+fast_shortage_days,2,FAST product: shortage if less than this many days of stock
+fast_surplus_days,14,FAST product: surplus above this
+fast_target_days,6,FAST: refill a short store up to this
+fast_keep_days,4,FAST: a source store keeps at least this
+medium_shortage_days,5,MEDIUM product shortage
+medium_surplus_days,30,MEDIUM surplus
+medium_target_days,14,MEDIUM refill target
+medium_keep_days,10,MEDIUM source keeps
+slow_shortage_days,10,SLOW product shortage
+slow_surplus_days,60,SLOW surplus
+slow_target_days,30,SLOW refill target
+slow_keep_days,20,SLOW source keeps
+check_slow_on_weekday,Monday,SLOW products are only checked on this day. FAST and MEDIUM are checked every day
+van_capacity_units,2500,Volume units one van can carry (1 unit = one small box)
+van_fixed_cost_eur,25,EUR per van stop loop (driver time)
+van_cost_per_km_eur,0.6,EUR per km
+min_line_value_eur,30,Do not move a line worth less than this (cost value)
+lost_sale_rate,0.8,Share of missed demand that is really lost
+ghost_min_expected_units,4,Expected sales in window before zero sales looks suspicious
+manager_email,manager@example.com,Who receives the approval email (change me)

@@ -1,0 +1,143 @@
+{
+  "name": "Weekly Report",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "weeks",
+              "triggerAtDay": [
+                1
+              ],
+              "triggerAtHour": 8
+            }
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.4,
+      "position": [
+        0,
+        0
+      ],
+      "id": "028b57c7-6b05-4239-a868-19e84b68141d",
+      "name": "Schedule Trigger"
+    },
+    {
+      "parameters": {
+        "documentId": {
+          "__rl": true,
+          "value": "YOUR_GOOGLE_SHEET_ID",
+          "mode": "list",
+          "cachedResultName": "Stock Rebalancing",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/YOUR_GOOGLE_SHEET_ID/edit"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "YOUR_SHEET_TAB_ID",
+          "mode": "list",
+          "cachedResultName": "Transfers",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/YOUR_GOOGLE_SHEET_ID/edit#gid=YOUR_SHEET_TAB_ID"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        224,
+        0
+      ],
+      "id": "058e1ec8-30a3-4fde-ac7e-063777e850d7",
+      "name": "Read Transfers",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "YOUR_GOOGLESHEETS_CREDENTIAL_ID",
+          "name": "YOUR_GOOGLESHEETSOAUTH2API_CREDENTIAL"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "const rows = $input.all().map(i => i.json);\nconst round = n => Math.round(n * 100) / 100;\nconst sum = list => round(list.reduce((s, r) => s + Number(r.net_saving_eur || 0), 0));\n\nconst approved = rows.filter(r => r.status === 'approved');\nconst rejected = rows.filter(r => r.status === 'rejected');\nconst pending = rows.filter(r => r.status === 'proposed');\n\nconst td = 'style=\"padding:6px;border:1px solid #ddd;\"';\nconst line = r => `<tr><td ${td}>${r.transfer_id}</td><td ${td}>${r.product}</td><td ${td}>${r.from_store} to ${r.to_store}</td><td ${td}>${r.qty}</td><td ${td}>${r.net_saving_eur} EUR</td><td ${td}>${r.status}</td></tr>`;\n\nconst today = new Date().toISOString().slice(0, 10);\n\nconst html = `\n<h2>Multi-store - Weekly stock transfer report</h2>\n<p>Report date: ${today}</p>\n<ul>\n<li>Transfers proposed: <b>${rows.length}</b></li>\n<li>Approved: <b>${approved.length}</b> (saving ${sum(approved)} EUR)</li>\n<li>Rejected: <b>${rejected.length}</b></li>\n<li>Still waiting for a decision: <b>${pending.length}</b> (potential saving ${sum(pending)} EUR)</li>\n</ul>\n<table style=\"border-collapse:collapse;\">\n<tr><th ${td}>ID</th><th ${td}>Product</th><th ${td}>Route</th><th ${td}>Qty</th><th ${td}>Net saving</th><th ${td}>Status</th></tr>\n${rows.map(line).join('')}\n</table>`;\n\nreturn [{ json: { to: 'manager@example.com', subject: `Weekly report - ${approved.length} approved, ${pending.length} waiting`, html } }];"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        448,
+        0
+      ],
+      "id": "c28749af-87be-4f7f-8841-7ad360e440a9",
+      "name": "Code in JavaScript"
+    },
+    {
+      "parameters": {
+        "sendTo": "={{ $json.to }}",
+        "subject": "={{ $json.subject }}",
+        "message": "={{ $json.html }}",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "position": [
+        672,
+        0
+      ],
+      "id": "f6b503c9-14c2-48bd-bf07-b5399de75ff4",
+      "name": "Send a message",
+      "webhookId": "YOUR_WEBHOOK_ID",
+      "credentials": {
+        "gmailOAuth2": {
+          "id": "YOUR_GMAILOAUTH2_CREDENTIAL_ID",
+          "name": "YOUR_GMAILOAUTH2_CREDENTIAL"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Schedule Trigger": {
+      "main": [
+        [
+          {
+            "node": "Read Transfers",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read Transfers": {
+      "main": [
+        [
+          {
+            "node": "Code in JavaScript",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Code in JavaScript": {
+      "main": [
+        [
+          {
+            "node": "Send a message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "meta": {
+    "templateCredsSetupCompleted": true
+  },
+  "nodeGroups": []
+}

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" font-family="Arial, sans-serif">
+  <rect width="960" height="420" fill="#ffffff"/>
+  <text x="480" y="32" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2937">Multi-store - Stock Rebalancing (3 n8n workflows, 1 Google Sheet)</text>
+  <g font-size="13" fill="#111827">
+    <rect x="30" y="60" width="900" height="110" rx="10" fill="#eff6ff" stroke="#3b82f6"/>
+    <text x="45" y="82" font-weight="bold" fill="#1d4ed8">1. Daily workflow - 07:00 Paris</text>
+    <rect x="45" y="95" width="110" height="55" rx="6" fill="#fff" stroke="#9ca3af"/><text x="100" y="118" text-anchor="middle">Schedule</text><text x="100" y="135" text-anchor="middle">trigger</text>
+    <rect x="175" y="95" width="120" height="55" rx="6" fill="#fff" stroke="#9ca3af"/><text x="235" y="118" text-anchor="middle">Read 6 sheet</text><text x="235" y="135" text-anchor="middle">tabs</text>
+    <rect x="315" y="95" width="120" height="55" rx="6" fill="#fff" stroke="#9ca3af"/><text x="375" y="118" text-anchor="middle">Measure demand</text><text x="375" y="135" text-anchor="middle">+ find transfers</text>
+    <rect x="455" y="95" width="110" height="55" rx="6" fill="#fff" stroke="#9ca3af"/><text x="510" y="118" text-anchor="middle">Sort by type</text><text x="510" y="135" text-anchor="middle">(Switch)</text>
+    <rect x="585" y="95" width="120" height="55" rx="6" fill="#fff" stroke="#9ca3af"/><text x="645" y="118" text-anchor="middle">Skip duplicates</text><text x="645" y="135" text-anchor="middle">+ save proposals</text>
+    <rect x="725" y="95" width="190" height="55" rx="6" fill="#fff" stroke="#9ca3af"/><text x="820" y="118" text-anchor="middle">Email manager with</text><text x="820" y="135" text-anchor="middle">Approve / Reject links</text>
+  </g>
+  <g font-size="13" fill="#111827">
+    <rect x="30" y="200" width="440" height="110" rx="10" fill="#f0fdf4" stroke="#22c55e"/>
+    <text x="45" y="222" font-weight="bold" fill="#15803d">2. Approval workflow - webhook</text>
+    <rect x="45" y="235" width="120" height="55" rx="6" fill="#fff" stroke="#9ca3af"/><text x="105" y="258" text-anchor="middle">Webhook</text><text x="105" y="275" text-anchor="middle">GET click</text>
+    <rect x="185" y="235" width="140" height="55" rx="6" fill="#fff" stroke="#9ca3af"/><text x="255" y="258" text-anchor="middle">Update row by</text><text x="255" y="275" text-anchor="middle">transfer_id</text>
+    <rect x="345" y="235" width="110" height="55" rx="6" fill="#fff" stroke="#9ca3af"/><text x="400" y="258" text-anchor="middle">Reply page</text><text x="400" y="275" text-anchor="middle">"Thank you"</text>
+    <rect x="490" y="200" width="440" height="110" rx="10" fill="#fff7ed" stroke="#f97316"/>
+    <text x="505" y="222" font-weight="bold" fill="#c2410c">3. Weekly report - Monday 08:00 Paris</text>
+    <rect x="505" y="235" width="110" height="55" rx="6" fill="#fff" stroke="#9ca3af"/><text x="560" y="258" text-anchor="middle">Schedule</text><text x="560" y="275" text-anchor="middle">trigger</text>
+    <rect x="635" y="235" width="120" height="55" rx="6" fill="#fff" stroke="#9ca3af"/><text x="695" y="258" text-anchor="middle">Read</text><text x="695" y="275" text-anchor="middle">Transfers</text>
+    <rect x="775" y="235" width="140" height="55" rx="6" fill="#fff" stroke="#9ca3af"/><text x="845" y="258" text-anchor="middle">Build + email</text><text x="845" y="275" text-anchor="middle">weekly report</text>
+  </g>
+  <rect x="30" y="335" width="900" height="60" rx="10" fill="#f3f4f6" stroke="#6b7280"/>
+  <text x="480" y="362" text-anchor="middle" font-size="14" font-weight="bold" fill="#111827">Google Sheet: Stores | Products | Stock | Sales | Distances | Settings | Transfers</text>
+  <text x="480" y="382" text-anchor="middle" font-size="12" fill="#374151">All data is invented. The workflows meet through the sheet and the email links.</text>
+</svg>

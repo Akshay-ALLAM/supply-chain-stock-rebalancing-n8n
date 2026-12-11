@@ -1,0 +1,151 @@
+sku,name,category,unit_price_ht,unit_cost,pack_size,volume,turnover_class
+X0001,Eau minerale 6x1.5L,Boissons,2.08,1.62,6,6,FAST
+X0002,Eau gazeuse 6x1L,Boissons,2.49,1.94,6,6,FAST
+X0003,Jus d'orange 1L,Boissons,1.49,1.16,6,6,FAST
+X0004,Cola 2L,Boissons,1.41,1.1,6,6,FAST
+X0005,Limonade 1.5L,Boissons,1.08,0.84,12,6,MEDIUM
+X0006,Sirop grenadine 75cl,Boissons,1.91,1.49,6,6,MEDIUM
+X0007,Cafe moulu 250g,Boissons,2.49,1.94,6,6,MEDIUM
+X0008,The vert 25 sachets,Boissons,1.49,1.16,6,6,MEDIUM
+X0009,Chocolat en poudre 400g,Boissons,2.08,1.62,6,6,MEDIUM
+X0010,Jus de pomme 1L,Boissons,1.33,1.04,6,6,MEDIUM
+X0011,Eau petillante citron 1.5L,Boissons,0.83,0.65,12,6,MEDIUM
+X0012,Boisson energisante 25cl,Boissons,0.99,0.77,12,6,MEDIUM
+X0013,Infusion tilleul 20 sachets,Boissons,1.24,0.97,12,6,SLOW
+X0014,Lait demi-ecreme 6x1L,Boissons,4.99,3.89,4,6,FAST
+X0015,Cafe capsules x20,Boissons,3.33,2.6,4,6,MEDIUM
+X0016,Chips nature 150g,Epicerie et snacks,1.08,0.78,12,1,FAST
+X0017,Biscuits chocolat 300g,Epicerie et snacks,1.49,1.07,6,1,FAST
+X0018,Bonbons gelifies 200g,Epicerie et snacks,1.24,0.89,12,1,FAST
+X0019,Chocolat noir tablette 100g,Epicerie et snacks,0.99,0.71,12,1,FAST
+X0020,Barres cereales x6,Epicerie et snacks,1.66,1.2,6,1,MEDIUM
+X0021,Cacahuetes 200g,Epicerie et snacks,1.16,0.84,12,1,MEDIUM
+X0022,Gaufrettes 250g,Epicerie et snacks,1.08,0.78,12,1,MEDIUM
+X0023,Popcorn micro-ondes x3,Epicerie et snacks,1.33,0.96,6,1,MEDIUM
+X0024,Pates spaghetti 500g,Epicerie et snacks,0.83,0.6,12,1,FAST
+X0025,Riz long 1kg,Epicerie et snacks,1.57,1.13,6,1,FAST
+X0026,Sauce tomate 400g,Epicerie et snacks,0.99,0.71,12,1,FAST
+X0027,Conserve thon 160g,Epicerie et snacks,1.24,0.89,12,1,FAST
+X0028,Cereales petit-dejeuner 375g,Epicerie et snacks,1.91,1.38,6,1,MEDIUM
+X0029,Compote pomme x4,Epicerie et snacks,1.49,1.07,6,1,MEDIUM
+X0030,Biscottes x36,Epicerie et snacks,1.16,0.84,12,1,MEDIUM
+X0031,Lessive liquide 1.5L,Entretien maison,4.16,2.7,4,3,FAST
+X0032,Liquide vaisselle 750ml,Entretien maison,1.33,0.86,6,3,FAST
+X0033,Nettoyant sol 1L,Entretien maison,1.66,1.08,6,3,MEDIUM
+X0034,Eponges x5,Entretien maison,1.08,0.7,12,3,FAST
+X0035,Sacs poubelle 30L x20,Entretien maison,1.66,1.08,6,3,FAST
+X0036,Papier toilette x12,Entretien maison,3.74,2.43,4,3,FAST
+X0037,Essuie-tout x2,Entretien maison,1.66,1.08,6,3,FAST
+X0038,Javel 1L,Entretien maison,0.83,0.54,12,3,MEDIUM
+X0039,Nettoyant vitres 500ml,Entretien maison,1.24,0.81,12,3,MEDIUM
+X0040,Adoucissant 1L,Entretien maison,2.08,1.35,6,3,MEDIUM
+X0041,Desodorisant WC,Entretien maison,1.08,0.7,12,3,MEDIUM
+X0042,Gel WC 750ml,Entretien maison,0.99,0.64,12,3,MEDIUM
+X0043,Lingettes multi-usages x50,Entretien maison,1.24,0.81,12,3,MEDIUM
+X0044,Pastilles lave-vaisselle x30,Entretien maison,3.33,2.16,4,3,MEDIUM
+X0045,Serpilliere x2,Entretien maison,1.66,1.08,6,3,MEDIUM
+X0046,Shampoing 250ml,Hygiene et beaute,1.66,1.0,6,1.5,FAST
+X0047,Gel douche 250ml,Hygiene et beaute,1.24,0.74,12,1.5,FAST
+X0048,Dentifrice 75ml,Hygiene et beaute,1.08,0.65,12,1.5,FAST
+X0049,Brosse a dents x2,Hygiene et beaute,1.24,0.74,12,1.5,FAST
+X0050,Deodorant 150ml,Hygiene et beaute,1.91,1.15,6,1.5,FAST
+X0051,Savon liquide 300ml,Hygiene et beaute,0.99,0.59,12,1.5,FAST
+X0052,Cotons x100,Hygiene et beaute,0.83,0.5,12,1.5,MEDIUM
+X0053,Mouchoirs x10,Hygiene et beaute,1.08,0.65,12,1.5,FAST
+X0054,Rasoirs jetables x5,Hygiene et beaute,1.66,1.0,6,1.5,MEDIUM
+X0055,Creme mains 75ml,Hygiene et beaute,1.49,0.89,6,1.5,MEDIUM
+X0056,Serviettes hygieniques x14,Hygiene et beaute,1.08,0.65,12,1.5,MEDIUM
+X0057,Coton-tiges x200,Hygiene et beaute,0.74,0.44,12,1.5,MEDIUM
+X0058,Gel hydroalcoolique 100ml,Hygiene et beaute,0.99,0.59,12,1.5,MEDIUM
+X0059,Shampoing enfant 250ml,Hygiene et beaute,1.66,1.0,6,1.5,MEDIUM
+X0060,Baume levres,Hygiene et beaute,0.83,0.5,12,1.5,MEDIUM
+X0061,Poele 24cm,Cuisine,6.66,3.66,2,3,SLOW
+X0062,Casserole 18cm,Cuisine,5.83,3.21,2,3,SLOW
+X0063,Set couteaux x3,Cuisine,4.16,2.29,4,3,SLOW
+X0064,Boites conservation x5,Cuisine,3.33,1.83,4,3,MEDIUM
+X0065,Verres x6,Cuisine,2.49,1.37,6,3,SLOW
+X0066,Assiettes plates x6,Cuisine,4.99,2.74,4,3,SLOW
+X0067,Mugs x4,Cuisine,3.33,1.83,4,3,SLOW
+X0068,Planche a decouper,Cuisine,2.49,1.37,6,3,SLOW
+X0069,Passoire,Cuisine,2.08,1.14,6,3,SLOW
+X0070,Ouvre-boite,Cuisine,1.66,0.91,6,3,SLOW
+X0071,Torchons x3,Cuisine,2.49,1.37,6,3,SLOW
+X0072,Maniques x2,Cuisine,1.66,0.91,6,3,SLOW
+X0073,Couverts x24,Cuisine,5.83,3.21,2,3,SLOW
+X0074,Bouilloire,Cuisine,10.83,5.96,1,3,SLOW
+X0075,Papier aluminium 20m,Cuisine,1.24,0.68,12,3,MEDIUM
+X0076,Bougie parfumee,Maison et deco,2.08,1.14,6,4,MEDIUM
+X0077,Cadre photo 13x18,Maison et deco,1.66,0.91,6,4,MEDIUM
+X0078,Coussin 40x40,Maison et deco,4.16,2.29,4,4,SLOW
+X0079,Plaid polaire,Maison et deco,4.99,2.74,4,4,SLOW
+X0080,Ampoule LED E27 x2,Maison et deco,2.49,1.37,6,4,MEDIUM
+X0081,Piles AA x8,Maison et deco,2.91,1.6,4,4,MEDIUM
+X0082,Rallonge electrique 3m,Maison et deco,3.33,1.83,4,4,SLOW
+X0083,Multiprise 4 prises,Maison et deco,4.99,2.74,4,4,SLOW
+X0084,Cintres x10,Maison et deco,1.66,0.91,6,4,MEDIUM
+X0085,Panier de rangement,Maison et deco,3.33,1.83,4,4,SLOW
+X0086,Tapis de bain,Maison et deco,4.16,2.29,4,4,SLOW
+X0087,Rideau de douche,Maison et deco,3.33,1.83,4,4,SLOW
+X0088,Boite de rangement 28L,Maison et deco,4.16,2.29,4,4,SLOW
+X0089,Horloge murale,Maison et deco,4.16,2.29,4,4,SLOW
+X0090,Serviette de bain,Maison et deco,4.16,2.29,4,4,SLOW
+X0091,Puzzle 100 pieces,Jouets,3.33,1.83,4,3,MEDIUM
+X0092,Jeu de cartes,Jouets,1.66,0.91,6,3,MEDIUM
+X0093,Poupee mannequin,Jouets,4.16,2.29,4,3,SLOW
+X0094,Voiture telecommandee,Jouets,8.33,4.58,2,3,SLOW
+X0095,Peluche 30cm,Jouets,4.16,2.29,4,3,SLOW
+X0096,Jeu de societe famille,Jouets,8.33,4.58,2,3,SLOW
+X0097,Briques de construction 120p,Jouets,6.66,3.66,2,3,SLOW
+X0098,Pate a modeler x6,Jouets,2.49,1.37,6,3,MEDIUM
+X0099,Feutres x24,Jouets,2.08,1.14,6,3,MEDIUM
+X0100,Ballon de foot,Jouets,4.16,2.29,4,3,SLOW
+X0101,Deguisement enfant,Jouets,5.83,3.21,2,3,SLOW
+X0102,Circuit de voitures,Jouets,10.83,5.96,1,3,SLOW
+X0103,Livre a colorier,Jouets,1.66,0.91,6,3,MEDIUM
+X0104,Peinture aux doigts x6,Jouets,2.49,1.37,6,3,SLOW
+X0105,Jeu de memoire,Jouets,3.33,1.83,4,3,SLOW
+X0106,Cahier 96 pages,Papeterie scolaire,1.08,0.59,12,1,FAST
+X0107,Stylos billes x10,Papeterie scolaire,1.66,0.91,6,1,FAST
+X0108,Classeur A4,Papeterie scolaire,1.49,0.82,6,1,MEDIUM
+X0109,Trousse,Papeterie scolaire,2.49,1.37,6,1,MEDIUM
+X0110,Sac a dos scolaire,Papeterie scolaire,10.83,5.96,1,1,SLOW
+X0111,Colle baton x3,Papeterie scolaire,1.24,0.68,12,1,MEDIUM
+X0112,Ciseaux,Papeterie scolaire,1.08,0.59,12,1,MEDIUM
+X0113,Crayons de couleur x24,Papeterie scolaire,2.49,1.37,6,1,MEDIUM
+X0114,Papier A4 500 feuilles,Papeterie scolaire,4.16,2.29,4,1,MEDIUM
+X0115,Surligneurs x4,Papeterie scolaire,1.66,0.91,6,1,MEDIUM
+X0116,Calculatrice,Papeterie scolaire,5.83,3.21,2,1,SLOW
+X0117,Agenda,Papeterie scolaire,3.33,1.83,4,1,SLOW
+X0118,Pochettes plastiques x100,Papeterie scolaire,2.08,1.14,6,1,MEDIUM
+X0119,Gomme et taille-crayon,Papeterie scolaire,0.83,0.46,12,1,MEDIUM
+X0120,Regle 30cm,Papeterie scolaire,0.66,0.36,12,1,MEDIUM
+X0121,Terreau 20L,Jardin et bricolage,3.33,1.93,4,5,SLOW
+X0122,Gants de jardinage,Jardin et bricolage,2.08,1.21,6,5,SLOW
+X0123,Arrosoir 5L,Jardin et bricolage,3.33,1.93,4,5,SLOW
+X0124,Pot de fleurs 25cm,Jardin et bricolage,2.91,1.69,4,5,SLOW
+X0125,Graines potageres,Jardin et bricolage,1.08,0.63,12,5,MEDIUM
+X0126,Tournevis jeu de 6,Jardin et bricolage,3.33,1.93,4,5,SLOW
+X0127,Marteau,Jardin et bricolage,4.16,2.41,4,5,SLOW
+X0128,Ruban adhesif x3,Jardin et bricolage,1.66,0.96,6,5,MEDIUM
+X0129,Colle forte,Jardin et bricolage,1.66,0.96,6,5,MEDIUM
+X0130,Peinture blanche 2.5L,Jardin et bricolage,10.83,6.28,1,5,SLOW
+X0131,Pinceaux x5,Jardin et bricolage,2.49,1.44,6,5,SLOW
+X0132,Chevilles et vis assortiment,Jardin et bricolage,3.33,1.93,4,5,SLOW
+X0133,Meches perceuse x10,Jardin et bricolage,4.16,2.41,4,5,SLOW
+X0134,Insecticide spray,Jardin et bricolage,2.49,1.44,6,5,SLOW
+X0135,Desherbant 1L,Jardin et bricolage,4.16,2.41,4,5,SLOW
+X0136,Guirlande lumineuse LED 10m,Noel,5.83,2.92,2,3,MEDIUM
+X0137,Sapin artificiel 120cm,Noel,12.49,6.25,1,3,MEDIUM
+X0138,Boules de Noel x24,Noel,4.16,2.08,4,3,MEDIUM
+X0139,Papier cadeau x3,Noel,1.66,0.83,6,3,FAST
+X0140,Calendrier de l'Avent chocolat,Noel,2.49,1.25,6,3,FAST
+X0141,Pere Noel en chocolat,Noel,2.08,1.04,6,3,MEDIUM
+X0142,Bougies de Noel x4,Noel,2.08,1.04,6,3,MEDIUM
+X0143,Couronne de porte,Noel,4.99,2.5,4,3,SLOW
+X0144,Kit decoration de table,Noel,3.33,1.67,4,3,MEDIUM
+X0145,Bonnet de Noel x2,Noel,1.66,0.83,6,3,MEDIUM
+X0146,Serviettes de table Noel x20,Noel,1.24,0.62,12,3,MEDIUM
+X0147,Etoile lumineuse,Noel,4.16,2.08,4,3,MEDIUM
+X0148,Pochettes cadeaux x6,Noel,1.66,0.83,6,3,MEDIUM
+X0149,Guirlande de sapin 2m,Noel,1.66,0.83,6,3,MEDIUM
+X0150,Stickers de fenetre Noel,Noel,1.24,0.62,12,3,MEDIUM

@@ -1,0 +1,13 @@
+store_id,name,commune,size_factor,lat,lon
+S01,Store Saint-Denis Basilique,Saint-Denis,1.3,48.9362,2.3574
+S02,Store Paris 18 Barbes,Paris 18e,1.5,48.8838,2.3497
+S03,Store Paris 20 Gambetta,Paris 20e,1.0,48.865,2.3985
+S04,Store Montreuil Croix-de-Chavaux,Montreuil,1.2,48.861,2.443
+S05,Store Paris 15 Convention,Paris 15e,1.1,48.8367,2.2965
+S06,Store Paris 13 Italie,Paris 13e,1.2,48.831,2.356
+S07,Store Ivry-sur-Seine,Ivry-sur-Seine,0.8,48.813,2.387
+S08,Store Creteil Soleil,Creteil,1.2,48.7904,2.4556
+S09,Store Boulogne-Billancourt,Boulogne-Billancourt,0.9,48.8397,2.2399
+S10,Store Nanterre Prefecture,Nanterre,1.0,48.8924,2.2069
+S11,Store Levallois-Perret,Levallois-Perret,0.7,48.8938,2.2876
+S12,Store Bobigny Pablo Picasso,Bobigny,1.0,48.9086,2.4397

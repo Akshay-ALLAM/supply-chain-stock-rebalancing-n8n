@@ -1,0 +1,5 @@
+transfer_id,created_date,sku,product,from_store,to_store,qty,km,benefit_eur,cost_eur,net_saving_eur,status,approved_by,approved_at
+T-2026-12-11-001,2026-12-11,X0001,Eau minerale 6x1.5L,S11,S01,96,9,33.70,30.40,3.30,approved,manager@example.com,2026-12-11T17:07:09+01:00
+T-2026-12-11-002,2026-12-11,X0001,Eau minerale 6x1.5L,S09,S02,102,12.2,35.80,32.32,3.48,rejected,manager@example.com,2026-12-11T17:07:18+01:00
+T-2026-12-11-003,2026-12-11,X0140,Calendrier de l'Avent chocolat,S09,S08,72,21.7,66.75,38.02,28.73,approved,manager@example.com,2026-12-11T17:07:27+01:00
+T-2026-12-11-004,2026-12-11,X0140,Calendrier de l'Avent chocolat,S11,S04,60,15.5,55.13,34.30,20.83,rejected,manager@example.com,2026-12-11T17:07:38+01:00
