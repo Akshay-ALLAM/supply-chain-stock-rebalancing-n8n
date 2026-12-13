@@ -12,6 +12,8 @@ An n8n automation for a multi-store retail chain. Every morning it finds product
 
 *Real run on my local n8n: the workflow reads the sheet, finds 4 profitable transfers, emails the manager, and the Approve / Reject clicks update the sheet. Full video: [`demo/stock-rebalancing-demo.mp4`](demo/stock-rebalancing-demo.mp4).*
 
+Narrated walkthrough (AI voice): [English](demo/walkthrough-en.mp4) | [Français, voix IA](demo/walkthrough-fr.mp4)
+
 ### Project Assets
 
 | What | Where |
