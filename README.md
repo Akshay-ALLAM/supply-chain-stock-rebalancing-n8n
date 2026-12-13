@@ -51,7 +51,7 @@ Narrated walkthrough (AI voice): [English](demo/walkthrough-en.mp4) | [Français
 
 ![Transfers after decisions](screenshots/08-transfers-after-decisions.png)
 
-**Result of the run shown above (12 stores, 150 products, 1,800 stock lines):**
+**Result of the run shown above (12 stores, 150 products, 1,800 stock lines). These figures come from invented sample data, so treat them as an estimate from a demo run, not a real client result:**
 
 | Metric | Value |
 | --- | --- |
